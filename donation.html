@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>쿠애나 & 아이유 Thank You Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #a8d8ff, #ffffff);
+      min-height: 100vh;
+      color: #1a1a1a;
+      text-align: center;
+      padding: 40px 20px;
+      overflow-x: hidden;
+    }
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      color: #003366;
+      text-shadow: 0 0 12px rgba(255,255,255,0.7);
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      color: #336699;
+    }
+    h3 {
+      font-size: 1.2rem;
+      margin-bottom: 35px;
+      color: #004080;
+    }
+    .donor-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 18px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .donor {
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 25px;
+      padding: 14px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #003366;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .donor:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+      background: rgba(255, 255, 255, 0.95);
+    }
+    footer {
+      margin-top: 60px;
+      font-size: 1rem;
+      color: #004080;
+      font-weight: 600;
+    }
+    /* Floating hearts/stars for cuteness */
+    .floating {
+      position: fixed;
+      width: 20px;
+      height: 20px;
+      background: rgba(255,255,255,0.7);
+      border-radius: 50%;
+      animation: float 8s infinite ease-in-out;
+    }
+    @keyframes float {
+      0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>2025 IU Bye, Summer Fan Meet-Up</h1>
+  <h2>Rice Wreath Support 💙</h2>
+  <h3>Thank You to our Donors!</h3>
+
+  <div class="donor-list">
+    <div class="donor">Lim Xin Yuen</div>
+    <div class="donor">Low Boon Sing</div>
+    <div class="donor">Ng Seang Don</div>
+    <div class="donor">Lee Yong Sheng</div>
+    <div class="donor">Chin Hiew Fung</div>
+    <div class="donor">Lai Kar Hou</div>
+    <div class="donor">Stephanie</div>
+    <div class="donor">Tee Mei Ing</div>
+    <div class="donor">Tan Man Tian</div>
+    <div class="donor">Tan Zhao En</div>
+    <div class="donor">Lim Zhi Hern</div>
+    <div class="donor">Chin Wei Ann</div>
+    <div class="donor">Jean</div>
+    <div class="donor">Ho Phui Lay</div>
+    <div class="donor">Chow Kai Yen</div>
+    <div class="donor">Kam Chun Yew</div>
+    <div class="donor">Teoh Seng Tian</div>
+    <div class="donor">Vivien</div>
+    <div class="donor">Lai Da Sheng</div>
+    <div class="donor">Hong Zi Cheng</div>
+    <div class="donor">Ng Jen Min</div>
+    <div class="donor">Wong Chi Lie</div>
+    <div class="donor">Yeap Ting Chein</div>
+    <div class="donor">Sam Zi Feng</div>
+    <div class="donor">Wong Teng Wai</div>
+    <div class="donor">Chiong Mong Su</div>
+    <div class="donor">Yunie Mirnawati Binti Mohd Juri</div>
+    <div class="donor">Yap Li Zhi</div>
+    <div class="donor">Tan Yeong Wei</div>
+    <div class="donor">Lew Yi Ting</div>
+    <div class="donor">Sook Yee</div>
+    <div class="donor">Chin Hui Yee</div>
+    <div class="donor">Tie Yi Hua</div>
+    <div class="donor">Venice Book Xue Rou</div>
+  </div>
+
+  <footer>💙 With love, from 쿠애나 to IU 🤍</footer>
+
+  <!-- Floating bubbles for decoration -->
+  <div class="floating" style="left:10%; animation-delay:0s;"></div>
+  <div class="floating" style="left:30%; animation-delay:2s;"></div>
+  <div class="floating" style="left:50%; animation-delay:4s;"></div>
+  <div class="floating" style="left:70%; animation-delay:1s;"></div>
+  <div class="floating" style="left:90%; animation-delay:3s;"></div>
+</body>
+</html>
